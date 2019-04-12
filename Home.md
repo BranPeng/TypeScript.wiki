@@ -21,3 +21,9 @@ Welcome to the TypeScript wiki!
 [TypeScript入门](https://blog.csdn.net/qq_34829447/article/details/82725182)
 
 [TypeScript快速入门](https://blog.csdn.net/shuaicihai/article/details/73730131)
+
+[设计模式在 TypeScript 中的应用 - 单例模式](https://www.jianshu.com/p/1954edffaf2f)
+
+[TypeScript设计模式之单例、建造者、原型](https://www.cnblogs.com/brookshi/p/6505623.html) 
+
+[设计模式在 TypeScript 中的应用 - 观察者模式](https://www.jianshu.com/p/f27f085a76ef)
